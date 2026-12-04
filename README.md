@@ -1,12 +1,14 @@
-![CAMPO CIEGO / AEGIS — unified research identity](assets/campo-ciego-header.svg)
+![Blanco Méndez / AEGIS — technical investigation and problem solving](assets/brand-2027-en.svg)
 
 # Xián Blanco Méndez
 
-**Independent research & systems development · AEGIS**
+**Technical investigation & problem solving · Blanco Méndez / AEGIS**
 
 Website: [blancomendez.com](https://www.blancomendez.com/)
 
-I study the gap between what an AI agent was allowed to do, what actually happened when it acted, and what the available evidence can prove.
+[Español](README.es.md) · [Research and contribution index](RESEARCH.md)
+
+I investigate the gap between successful execution and correct outcomes. Blanco Méndez: scoped technical problem solving. AEGIS: experimental research on authority, evidence and recovery. Results include their limits.
 
 ### Questions I work on
 
@@ -38,13 +40,16 @@ An open question about reporting applicable versus total constraints alongside a
 **[Currentness v0.2 — research artifact](https://doi.org/10.5281/zenodo.22940604)**  
 An authored, bounded exploration of evidence and state validity. Subsequent self-review identified counterexamples beyond the original cases; correction and independent adjudication remain open.
 
+**[MCP Python SDK — URI-template contract clarification (issue #3861)](https://github.com/modelcontextprotocol/python-sdk/issues/3861)**  
+Authored the proposal and reviewed documentation/test changes. Two review refinements were incorporated by another developer in [commit ceed081f](https://github.com/1152405245hwc-coder/python-sdk/commit/ceed081fad3df8e87d8aed3810a2cac4f233b21b). [PR #3951](https://github.com/modelcontextprotocol/python-sdk/pull/3951) is closed without merge at this review. This is proposal and review work, not an upstream merged contribution or a runtime fix.
+
 ### Building AEGIS
 
 AEGIS is ongoing private research into durable, auditable agent systems. Its private code is not published here, and bounded self-review results should not be mistaken for independent, general validation.
 
 ### Professional practice
 
-**[Blanco Méndez](https://www.blancomendez.com/)** is my separate professional practice for bounded Excel/CSV/Python data workflows, reconciliation and reviewable exceptions. Public examples are synthetic; they are not client-delivery claims.
+**[Blanco Méndez](https://www.blancomendez.com/)** is my separate professional practice for scoped technical problem solving in data, integrations and automation, including Excel/CSV/Python workflows, reconciliation and reviewable exceptions. Public examples are synthetic; they are not client-delivery claims.
 
 ### Working method
 
@@ -60,3 +65,4 @@ I value concrete failure traces, independent counterexamples, and careful compar
 - [X · @XBlancoMendez](https://x.com/XBlancoMendez)
 - [Threads · @chn_wht](https://www.threads.com/@chn_wht)
 - [Instagram · @chn_wht](https://www.instagram.com/chn_wht/)
+
