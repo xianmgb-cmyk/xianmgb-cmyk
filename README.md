@@ -38,7 +38,7 @@ Proposed a fix and regression tests for NaN scores being clamped to a perfect sc
 An open question about reporting applicable versus total constraints alongside aggregate success metrics. This is not a confirmed defect report.
 
 **[Currentness v0.2 — research artifact](https://doi.org/10.5281/zenodo.22940604)**  
-An authored, bounded exploration of evidence and state validity. Subsequent self-review identified counterexamples beyond the original cases; correction and independent adjudication remain open.
+An authored, bounded exploration of evidence and state validity. Documented self-review identified counterexamples beyond the original cases. It is not presented here as independently validated or production-ready.
 
 **[MCP Python SDK — URI-template contract clarification (issue #3861)](https://github.com/modelcontextprotocol/python-sdk/issues/3861)**  
 Authored the proposal and reviewed documentation/test changes. Two review refinements were incorporated by another developer in [commit ceed081f](https://github.com/1152405245hwc-coder/python-sdk/commit/ceed081fad3df8e87d8aed3810a2cac4f233b21b). [PR #3951](https://github.com/modelcontextprotocol/python-sdk/pull/3951) is closed without merge at this review. This is proposal and review work, not an upstream merged contribution or a runtime fix.
